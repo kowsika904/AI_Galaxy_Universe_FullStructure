@@ -68,3 +68,56 @@ It includes:
 ---
 
 ## 🏗️ Project Architecture
+User Interaction Layer
+↓
+Event System (Mouse / Scroll / Voice)
+↓
+AI Command Processor (optional)
+↓
+Galaxy Engine Core
+↓
+Modules:
+├── Stars System
+├── Planets System
+├── Meteors System
+├── Nebula System
+├── Particles System
+↓
+Rendering Engine (Canvas / WebGL)
+↓
+
+## 📁 Folder Structure
+
+
+AI_Galaxy_Universe
+│
+├── index.html
+├── vite.config.js
+├── package.json
+├── package-lock.json
+│
+├── assets/
+│ ├── images
+│ ├── textures
+│ └── preview.png
+│
+├── css/
+│ └── style.css
+│
+├── js/
+│ ├── main.js
+│ ├── galaxy.js
+│ ├── gsapAnimation.js
+│ ├── meteor.js
+│ ├── mouseEffect.js
+│ ├── nebula.js
+│ ├── particles.js
+│ ├── planets.js
+│ ├── scroll.js
+│ ├── voice.js
+│ └── ollamaAPI.js
+│
+├── backend/
+│ └── api.js
+│
+└── node_modules
